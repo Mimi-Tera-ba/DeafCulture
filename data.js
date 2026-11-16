@@ -1,8 +1,174 @@
 // Deaf Culture 作品データベース
-// 全73作品（ジャンル：novel=小説・エッセイ, manga=漫画, movie=映画, drama=ドラマ）
-// 並び順：同一著者・シリーズ作品は連続配置し、全体は公開年・出版年が新しい順（降順）
+// 全76作品（ジャンル：novel=小説・エッセイ, manga=漫画, movie=映画, drama=ドラマ）
+// 並び順：同一著者・監督・シリーズ作品は連続配置し、全体は公開年・出版年が新しい順（降順）
 
 const worksData = [
+  {
+    "id": "deaflympics-stories",
+    "title": "デフリンピック・ストーリーズ",
+    "subtitle": "日本初開催「東京2025デフリンピック」——手話とアイコンタクトで世界に挑んだ日本代表の激闘の記録",
+    "categories": [
+      "movie"
+    ],
+    "themeTags": [
+      "デフリンピック",
+      "ドキュメンタリー",
+      "デフサッカー・ハンドボール",
+      "手話とスポーツ"
+    ],
+    "recommendedFor": "音のないフィールドで視線と手話を武器に戦うデフアスリートたちの情熱や、東京2025デフリンピックの舞台裏を知りたい方へ",
+    "leadText": "日本初開催となった「東京2025デフリンピック」を舞台に、悲願の世界一を目指す「デフサッカー女子日本代表」と、ゼロから立ち上がり初勝利を目指して奮闘する「デフハンドボール男子日本代表」の2チームを中心に追った渾身のドキュメンタリー映画。",
+    "medias": {
+      "movie": {
+        "type": "movie",
+        "badgeLabel": "🎬 ドキュメンタリー映画",
+        "thumbUrl": "images/deaflympics-stories-movie.jpg",
+        "creatorLabel": "監督・配給",
+        "creator": "監督：中村 和彦（『アイ・コンタクト』） ／ 製作・配給：らくだスタジオ",
+        "release": "2026年11月14日公開（ポレポレ東中野ほか全国順次公開）",
+        "highlightsSource": "公式解説＆編集部レビュー",
+        "highlights": "すべての回で日本語字幕付き上映＆UDCast音声ガイドに対応。競技の迫力だけでなく、手話という独自の言語文化への誇りや、選手たちの仕事・家族との日常まで多角的に映し出しています。",
+        "links": [
+          {
+            "name": "映画公式サイト",
+            "url": "https://deaflympicsstories2026.com/",
+            "type": "official"
+          },
+          {
+            "name": "映画.com 作品ページ",
+            "url": "https://eiga.com/movie/106883/",
+            "type": "vod"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "eye-contact",
+    "title": "アイ・コンタクト もう1つのなでしこジャパン ろう者女子サッカー",
+    "subtitle": "笛の音も仲間の声も聞こえないピッチで、アイコンタクトと手話で世界へ挑んだ少女たちの青春記録",
+    "categories": [
+      "movie",
+      "novel"
+    ],
+    "themeTags": [
+      "デフリンピック",
+      "ろう者女子サッカー",
+      "ドキュメンタリー",
+      "ろう教育の歴史"
+    ],
+    "recommendedFor": "『デフリンピック・ストーリーズ』の原点となる、デフサッカー女子日本代表の草創期の挑戦と成長を知りたい方へ",
+    "leadText": "2009年夏、台湾・台北で開催された第21回夏季デフリンピックに日本で初めて出場した「ろう者サッカー女子日本代表チーム」に密着。年齢も職業も異なる等身大の選手たちが、職場や学校での葛藤を抱えながらも世界の舞台へ駆け上がる姿を描く。",
+    "medias": {
+      "movie": {
+        "type": "movie",
+        "badgeLabel": "🎬 ドキュメンタリー映画",
+        "thumbUrl": "images/eye-contact-movie.jpg",
+        "creatorLabel": "監督",
+        "creator": "監督：中村 和彦（文部科学省特別選定・第27回山路ふみ子映画福祉賞受賞）",
+        "release": "2010年9月公開",
+        "highlightsSource": "公式解説＆編集部レビュー",
+        "highlights": "『デフリンピック・ストーリーズ』の中村和彦監督が自ら手話を学びながら取材した代表作。サッカーの熱戦とともに、かつてろう学校で手話が禁じられていた歴史や日本のろう教育の変遷にも深く切り込んでいます。",
+        "links": [
+          {
+            "name": "映画公式サイト",
+            "url": "http://www.eyecontact-movie.info/",
+            "type": "official"
+          },
+          {
+            "name": "U-NEXTで配信を見る",
+            "url": "https://video.unext.jp/",
+            "type": "vod"
+          }
+        ]
+      },
+      "novel": {
+        "type": "novel",
+        "badgeLabel": "📕 関連書籍（ノンフィクション）",
+        "thumbUrl": "images/eye-contact-book.jpg",
+        "creatorLabel": "著者",
+        "creator": "中村 和彦（岩波書店）",
+        "release": "2011年10月刊行",
+        "highlightsSource": "公式解説＆編集部レビュー",
+        "highlights": "映画では描ききれなかった選手一人ひとりの生い立ちや、聴覚障害者スポーツを取り巻く環境、台北デフリンピック後の物語までを監督自身が丁寧に書き下ろしたノンフィクション書籍です。",
+        "links": [
+          {
+            "name": "岩波書店 公式書籍ページ",
+            "url": "https://www.iwanami.co.jp/book/b262135.html",
+            "type": "official"
+          },
+          {
+            "name": "Amazonで探す",
+            "url": "https://www.amazon.co.jp/dp/4000220683",
+            "type": "amazon"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "4out",
+    "title": "4アウト ──もう一度、プレイボール──",
+    "subtitle": "「人生は、3アウトでは終わらない」——聴覚障害をはじめ多様なハンディキャップを持つ選手たちが集う実在の障害者野球チームの奇跡",
+    "categories": [
+      "movie",
+      "novel"
+    ],
+    "themeTags": [
+      "障害者野球・実話",
+      "難聴・聴覚障害の仲間",
+      "再起と挑戦",
+      "チームワーク"
+    ],
+    "recommendedFor": "「障害があるから無理だ」という周囲の壁を、仲間の工夫と情熱で打ち破っていく実話ヒューマンドラマに触れたい方へ",
+    "leadText": "社会人野球で戦力外通告を受けた主人公・矢上雄一（相葉雅紀）は、再就職先の障害者スポーツセンターで聴覚障害を持つ泉邦衛（松本利夫）らと出会う。さまざまな身体のハンディキャップを持つ仲間たちと共に、東京初の身体障害者野球チームを結成し日本一へ挑む感動作。",
+    "medias": {
+      "movie": {
+        "type": "movie",
+        "badgeLabel": "🎬 映画",
+        "thumbUrl": "images/4out-movie.jpg",
+        "creatorLabel": "監督・出演",
+        "creator": "監督：稲垣 壮洋 ／ 主演：相葉 雅紀、黒島 結菜、松本 利夫、斉藤 由貴、佐々木 蔵之介",
+        "release": "2026年11月6日公開（配給：S・D・P）",
+        "highlightsSource": "公式解説＆編集部レビュー",
+        "highlights": "東京で初めて結成された身体障害者野球チーム「東京ブルーサンダース」の実話を映画化。聴覚障害を持つ泉邦衛がチーム創設のきっかけを作る重要な役どころとして描かれ、それぞれの特性を補い合う独自のルールや工夫が胸を熱くさせます。",
+        "links": [
+          {
+            "name": "映画公式サイト",
+            "url": "https://4out-movie.com/",
+            "type": "official"
+          },
+          {
+            "name": "映画.com 作品ページ",
+            "url": "https://eiga.com/movie/106315/",
+            "type": "vod"
+          }
+        ]
+      },
+      "novel": {
+        "type": "novel",
+        "badgeLabel": "📕 原作ノンフィクション",
+        "thumbUrl": "images/4out-book.jpg",
+        "creatorLabel": "著者",
+        "creator": "平山 讓『4アウト ある障害者野球チームの挑戦』（中公文庫）",
+        "release": "2023年8月単行本 ／ 2026年9月文庫化（中央公論新社）",
+        "highlightsSource": "公式解説＆編集部レビュー",
+        "highlights": "『ありがとう、トニ・クロース』などで知られるノンフィクション作家・平山讓氏が、実在の障害者野球チームの創設メンバーたちの葛藤と絆を綿密な取材で描き出した感動の原作です。",
+        "links": [
+          {
+            "name": "中央公論新社 公式書籍ページ",
+            "url": "https://www.chuko.co.jp/bunko/2026/09/207839.html",
+            "type": "official"
+          },
+          {
+            "name": "Amazonで探す",
+            "url": "https://www.amazon.co.jp/dp/4122078393",
+            "type": "amazon"
+          }
+        ]
+      }
+    }
+  },
   {
     "id": "hataraku-rousha-wo-tazunete",
     "title": "働くろう者を訪ねて 21世紀を生きる 100人の肖像",
