@@ -1,5 +1,5 @@
 // Deaf Culture 作品データベース
-// 全76作品（ジャンル：novel=小説・エッセイ, manga=漫画, movie=映画, drama=ドラマ）
+// 全81作品（ジャンル：novel=小説・エッセイ, manga=漫画, movie=映画, drama=ドラマ）
 // 並び順：同一著者・監督・シリーズ作品は連続配置し、全体は公開年・出版年が新しい順（降順）
 
 const worksData = [
@@ -2034,6 +2034,46 @@ const worksData = [
     }
   },
   {
+    "id": "rousha-no-inori",
+    "title": "ろう者の祈り 心の声に気づいてほしい",
+    "subtitle": "「その目はじっと見ている。音のない世界で、ぼくらは十分わかりあえる」——朝日新聞の名連載から生まれたルポルタージュ",
+    "categories": [
+      "novel"
+    ],
+    "themeTags": [
+      "ルポルタージュ",
+      "ろう者と共生社会",
+      "日本語と手話の壁",
+      "当事者の声"
+    ],
+    "recommendedFor": "聴者中心の社会の中でろう者が直面する生きづらさや、手話通訳士・支援者と共に歩むリアルな現場を知りたい方へ",
+    "leadText": "朝日新聞経済面で大きな反響を呼んだ連載「ろう者の祈り」を大幅加筆して書籍化。新潟のNPO法人「にいまーる」の活動や、日本語の壁・就労の壁に向き合うろう者たちの人生、そして彼らと共に歩む手話通訳士や教師たちの姿を温かな眼差しで描く。",
+    "medias": {
+      "novel": {
+        "type": "novel",
+        "badgeLabel": "📕 ノンフィクション・ルポ",
+        "thumbUrl": "images/rousha-no-inori-book.jpg",
+        "creatorLabel": "著者",
+        "creator": "中島 隆（朝日新聞出版）",
+        "release": "2017年12月刊行",
+        "highlightsSource": "公式解説＆編集部レビュー",
+        "highlights": "「聞こえない孤独」の背景にある社会の無理解や教育の歴史を丁寧に紐解きながら、ろう者と聴者が本当にわかりあうためのヒントを提示してくれます（巻末にイラスト付き手話講座も収録）。",
+        "links": [
+          {
+            "name": "朝日新聞出版 公式書籍ページ",
+            "url": "https://publications.asahi.com/product/19645.html",
+            "type": "official"
+          },
+          {
+            "name": "Amazonで探す",
+            "url": "https://www.amazon.co.jp/dp/4022515074",
+            "type": "amazon"
+          }
+        ]
+      }
+    }
+  },
+  {
     "id": "wonderstruck",
     "title": "ワンダーストラック",
     "subtitle": "1927年のろう少女と1977年の中途失聴の少年が、博物館で時を超えて交差する物語",
@@ -2114,6 +2154,46 @@ const worksData = [
     }
   },
   {
+    "id": "william-hoy",
+    "title": "耳の聞こえないメジャーリーガー ウィリアム・ホイ",
+    "subtitle": "野球の「ストライク」「アウト」のハンドサインは彼から生まれた！大リーグの歴史を変えた実在のろう選手の伝記絵本",
+    "categories": [
+      "novel"
+    ],
+    "themeTags": [
+      "伝記絵本",
+      "実在のメジャーリーガー",
+      "野球のサインの起源",
+      "親子で読める"
+    ],
+    "recommendedFor": "子どもと一緒に楽しく読める絵本を探している方や、ろう者がスポーツの歴史を大きく変えた実話を知りたい方へ",
+    "leadText": "19世紀末のアメリカで、耳が聞こえないハンディを乗り越えてメジャーリーグの大スターとなったウィリアム・ホイ。審判のコールが聞こえずに不利な判定を受けていた彼が、審判に「手を使った合図」を提案し、現在の野球のジェスチャーが誕生するまでを描く。",
+    "medias": {
+      "novel": {
+        "type": "novel",
+        "badgeLabel": "📕 伝記絵本",
+        "thumbUrl": "images/william-hoy-book.jpg",
+        "creatorLabel": "著者・訳者",
+        "creator": "文：ナンシー・チャーニン ／ 絵：ジェズ・ツヤ ／ 訳：斉藤 洋（光村教育図書）",
+        "release": "2016年11月刊行",
+        "highlightsSource": "公式解説＆編集部レビュー",
+        "highlights": "いま私たちが当たり前のように目にしている野球審判のポーズやチームメイトの手話サインが、「聞こえないひとりの選手の工夫」から広まったという事実に、大人も子どももワクワクし勇気づけられる一冊です。",
+        "links": [
+          {
+            "name": "光村教育図書 公式ページ",
+            "url": "https://www.mitsumura-kyouiku.co.jp/books/detail/9784895728997",
+            "type": "official"
+          },
+          {
+            "name": "Amazonで探す",
+            "url": "https://www.amazon.co.jp/dp/4895728994",
+            "type": "amazon"
+          }
+        ]
+      }
+    }
+  },
+  {
     "id": "koe-no-katachi",
     "title": "聲の形",
     "subtitle": "伝えたい「こえ」がある。聞きたい「こえ」がある。",
@@ -2171,6 +2251,86 @@ const worksData = [
             "name": "京アニ作品情報",
             "url": "https://www.kyotoanimation.co.jp/works/koe/",
             "type": "official"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "shuwa-wo-ikiru",
+    "title": "手話を生きる ――少数言語が多数派日本語と出会うところで",
+    "subtitle": "日本手話を母語として学ぶ子どもたちと教師たちの実践から、「ことばとは何か」を問い直す名著",
+    "categories": [
+      "novel"
+    ],
+    "themeTags": [
+      "ノンフィクション",
+      "日本手話とバイリンガル教育",
+      "明晴学園",
+      "言語と文化"
+    ],
+    "recommendedFor": "『もうひとつの手話』の著者・斉藤道雄氏が、その後のろう教育の革新と「手話で生きる子どもたち」を追った続編的ルポを読みたい方へ",
+    "leadText": "日本手話を第一言語（母語）とし、手話と日本語のバイリンガル教育を行う日本初の私立ろう学校「明晴学園」。そこでいきいきと学び、自らのことばで思考し議論する子どもたちの姿を通して、少数言語としての手話の豊かさと多数派社会との出会いを描く。",
+    "medias": {
+      "novel": {
+        "type": "novel",
+        "badgeLabel": "📕 ノンフィクション",
+        "thumbUrl": "images/shuwa-wo-ikiru-book.jpg",
+        "creatorLabel": "著者",
+        "creator": "斉藤 道雄（みすず書房）",
+        "release": "2016年2月刊行",
+        "highlightsSource": "公式解説＆編集部レビュー",
+        "highlights": "名著『もうひとつの手話』から17年を経て、著者が教育現場のリアルな対話と葛藤を丁寧に記録。「手話は障害の補助手段ではなく、独立した豊かな言語である」ことが腑に落ちる一冊です。",
+        "links": [
+          {
+            "name": "みすず書房 公式書籍ページ",
+            "url": "https://www.msz.co.jp/book/detail/07974/",
+            "type": "official"
+          },
+          {
+            "name": "Amazonで探す",
+            "url": "https://www.amazon.co.jp/dp/4622079747",
+            "type": "amazon"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "mou-hitotsu-no-shuwa",
+    "title": "もうひとつの手話――ろう者の豊かな世界",
+    "subtitle": "手話は「不完全な日本語」ではない。独自の文法と文化を持つ豊かな世界に迫る名著",
+    "categories": [
+      "novel"
+    ],
+    "themeTags": [
+      "ろう文化",
+      "日本手話",
+      "ろう教育の歴史",
+      "ノンフィクション"
+    ],
+    "recommendedFor": "物語とあわせて、手話という言語の奥深さやろう者の歴史・文化をやさしい文章で知りたい方へ",
+    "leadText": "ニュースキャスター・ジャーナリストの著者が、ろう者の友人やろう学校の子どもたちとの出会いを通じて、「音のない世界」がいかにユーモアと表現力に満ちた豊かな文化であるかを解き明かすエッセイ。",
+    "medias": {
+      "novel": {
+        "type": "novel",
+        "badgeLabel": "📕 ノンフィクション・エッセイ",
+        "thumbUrl": "images/mouhitotsu_novel.jpg",
+        "creatorLabel": "著者",
+        "creator": "斉藤 道雄",
+        "release": "1999年刊行（晶文社）",
+        "highlightsSource": "編集部のおすすめ着眼点",
+        "highlights": "堅苦しい専門書ではなく、ひとりひとりのろう者との心温まるエピソードを通じて「ろう文化（デフ・カルチャー）」の本質がすっと胸に入ってくる入門の決定版です。",
+        "links": [
+          {
+            "name": "晶文社 公式情報",
+            "url": "https://www.shobunsha.co.jp/?p=1119",
+            "type": "official"
+          },
+          {
+            "name": "Amazonで見る",
+            "url": "https://www.amazon.co.jp/dp/4794963955",
+            "type": "amazon"
           }
         ]
       }
@@ -2566,6 +2726,46 @@ const worksData = [
     }
   },
   {
+    "id": "rousha-no-torisetsu",
+    "title": "ろう者のトリセツ 聴者のトリセツ ――ろう者と聴者の言葉のズレ",
+    "subtitle": "「なぜ話が噛み合わないの？」——ろう者と聴者の間にある文化・言語のズレを楽しく解き明かす相互理解の決定版！",
+    "categories": [
+      "novel"
+    ],
+    "themeTags": [
+      "相互理解ガイド・エッセイ",
+      "ろう文化と聴者文化",
+      "言葉のズレ",
+      "手話学習者必読"
+    ],
+    "recommendedFor": "手話を学んでいる方や、職場・友人関係でろう者と聴者の「感覚や表現の違い」を楽しく理解したい方へ",
+    "leadText": "同じ日本語の単語を使っていても、日本手話を母語とするろう者と、音声日本語を母語とする聴者では、言葉のニュアンスやストレートな表現の受け止め方に思わぬ「ズレ」が生まれる。日常のリアルなすれ違い事例をもとに、お互いの「トリセツ（取扱説明書）」をユーモアたっぷりに解説。",
+    "medias": {
+      "novel": {
+        "type": "novel",
+        "badgeLabel": "📕 エッセイ＆相互理解ガイド",
+        "thumbUrl": "images/rousha-no-torisetsu-book.jpg",
+        "creatorLabel": "編著・監修",
+        "creator": "編著：関西手話カレッジ ／ 監修：野崎 栄美子（星湖舎）",
+        "release": "2009年11月刊行",
+        "highlightsSource": "公式解説＆編集部レビュー",
+        "highlights": "「ろう者から見た聴者の不思議」と「聴者から見たろう者の不思議」の両方が対等に書かれており、「そういうことだったのか！」と目からウロコが落ちる実践的な一冊です。",
+        "links": [
+          {
+            "name": "版元ドットコム 書籍情報",
+            "url": "https://www.hanmoto.com/bd/isbn/9784863720084",
+            "type": "official"
+          },
+          {
+            "name": "Amazonで探す",
+            "url": "https://www.amazon.co.jp/dp/4863720084",
+            "type": "amazon"
+          }
+        ]
+      }
+    }
+  },
+  {
     "id": "coda-no-sekai",
     "title": "コーダの世界 手話の文化と声の文化",
     "subtitle": "日本に「CODA（コーダ）」という言葉と概念を広めた、温かくも深いノンフィクションの名著",
@@ -2680,6 +2880,46 @@ const worksData = [
             "name": "Amazon（DVD）で探す",
             "url": "https://www.amazon.co.jp/s?k=ラブレター+愛の劇場+DVD",
             "type": "vod"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "mimi-no-kikoenai-ko-ga-watarimasu",
+    "title": "耳の聞こえない子がわたります",
+    "subtitle": "映画『愛は静けさの中に』のオスカー俳優マーリー・マトリンが、自身の少女時代をもとに描いた感動の児童文学",
+    "categories": [
+      "novel"
+    ],
+    "themeTags": [
+      "児童文学・物語",
+      "当事者作家",
+      "少女たちの友情",
+      "手話と学校生活"
+    ],
+    "recommendedFor": "小学生から大人まで読める温かい友情物語を探している方や、マーリー・マトリン自身の原体験に触れたい方へ",
+    "leadText": "家の前の道路に立てられた「耳の聞こえない子がわたります（DEAF CHILD AREA）」という黄色い標識。耳が聞こえないけれど明るく行動的な9歳の少女ミーガンと、近所に引っ越してきた内気な聴者の少女シンディが、手話や学校生活を通じてかけがえのない親友になっていく物語。",
+    "medias": {
+      "novel": {
+        "type": "novel",
+        "badgeLabel": "📕 児童書・小説",
+        "thumbUrl": "images/mimi-no-kikoenai-ko-book.jpg",
+        "creatorLabel": "著者・訳者",
+        "creator": "作：マーリー・マトリン ／ 訳：日当 陽子 ／ 絵：矢島 眞澄（フレーベル館）",
+        "release": "2007年8月刊行",
+        "highlightsSource": "公式解説＆編集部レビュー",
+        "highlights": "アカデミー賞受賞俳優であり映画『コーダ あいのうた』にも出演したマーリー・マトリン氏による自伝的児童小説。特別扱いされることへの戸惑いや、友だちと対等に笑い合いたいという子どもの真っ直ぐな心が瑞々しく描かれています。",
+        "links": [
+          {
+            "name": "絵本ナビ 作品紹介ページ",
+            "url": "https://www.ehonnavi.net/ehon00.asp?no=21849",
+            "type": "official"
+          },
+          {
+            "name": "Amazonで探す",
+            "url": "https://www.amazon.co.jp/dp/457703445X",
+            "type": "amazon"
           }
         ]
       }
@@ -2920,46 +3160,6 @@ const worksData = [
             "name": "Amazon（DVD）で探す",
             "url": "https://www.amazon.co.jp/s?k=アイ・ラヴ・ユー+忍足亜希子",
             "type": "vod"
-          }
-        ]
-      }
-    }
-  },
-  {
-    "id": "mou-hitotsu-no-shuwa",
-    "title": "もうひとつの手話――ろう者の豊かな世界",
-    "subtitle": "手話は「不完全な日本語」ではない。独自の文法と文化を持つ豊かな世界に迫る名著",
-    "categories": [
-      "novel"
-    ],
-    "themeTags": [
-      "ろう文化",
-      "日本手話",
-      "ろう教育の歴史",
-      "ノンフィクション"
-    ],
-    "recommendedFor": "物語とあわせて、手話という言語の奥深さやろう者の歴史・文化をやさしい文章で知りたい方へ",
-    "leadText": "ニュースキャスター・ジャーナリストの著者が、ろう者の友人やろう学校の子どもたちとの出会いを通じて、「音のない世界」がいかにユーモアと表現力に満ちた豊かな文化であるかを解き明かすエッセイ。",
-    "medias": {
-      "novel": {
-        "type": "novel",
-        "badgeLabel": "📕 ノンフィクション・エッセイ",
-        "thumbUrl": "images/mouhitotsu_novel.jpg",
-        "creatorLabel": "著者",
-        "creator": "斉藤 道雄",
-        "release": "1999年刊行（晶文社）",
-        "highlightsSource": "編集部のおすすめ着眼点",
-        "highlights": "堅苦しい専門書ではなく、ひとりひとりのろう者との心温まるエピソードを通じて「ろう文化（デフ・カルチャー）」の本質がすっと胸に入ってくる入門の決定版です。",
-        "links": [
-          {
-            "name": "晶文社 公式情報",
-            "url": "https://www.shobunsha.co.jp/?p=1119",
-            "type": "official"
-          },
-          {
-            "name": "Amazonで見る",
-            "url": "https://www.amazon.co.jp/dp/4794963955",
-            "type": "amazon"
           }
         ]
       }
