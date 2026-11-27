@@ -688,7 +688,7 @@ const worksData = [
           },
           {
             "name": "映画.com 作品ページ",
-            "url": "https://eiga.com/movie/102658/",
+            "url": "https://eiga.com/movie/103878/",
             "type": "vod"
           }
         ]
@@ -848,7 +848,7 @@ const worksData = [
           },
           {
             "name": "映画情報（映画.com）",
-            "url": "https://eiga.com/movie/106078/",
+            "url": "https://eiga.com/movie/103961/",
             "type": "vod"
           }
         ]
@@ -1575,12 +1575,12 @@ const worksData = [
         "links": [
           {
             "name": "映画情報（映画.com）",
-            "url": "https://eiga.com/movie/99310/",
+            "url": "https://eiga.com/movie/96443/",
             "type": "official"
           },
           {
             "name": "映画ナタリー特集記事",
-            "url": "https://natalie.mu/eiga/news/462719",
+            "url": "https://natalie.mu/eiga/film/187979",
             "type": "official"
           }
         ]
@@ -1963,7 +1963,7 @@ const worksData = [
           },
           {
             "name": "映画情報（映画.com）",
-            "url": "https://eiga.com/movie/91933/",
+            "url": "https://eiga.com/movie/98748/",
             "type": "official"
           }
         ]
@@ -2535,7 +2535,7 @@ const worksData = [
           },
           {
             "name": "映画情報（映画.com）",
-            "url": "https://eiga.com/movie/80397/",
+            "url": "https://eiga.com/movie/81564/",
             "type": "vod"
           }
         ]
@@ -2873,7 +2873,7 @@ const worksData = [
         "links": [
           {
             "name": "映画情報（映画.com）",
-            "url": "https://eiga.com/movie/54124/",
+            "url": "https://eiga.com/movie/54636/",
             "type": "official"
           },
           {
@@ -3193,7 +3193,7 @@ const worksData = [
         "links": [
           {
             "name": "映画情報（映画.com）",
-            "url": "https://eiga.com/movie/42555/",
+            "url": "https://eiga.com/movie/34384/",
             "type": "official"
           },
           {
@@ -3319,7 +3319,7 @@ const worksData = [
         "links": [
           {
             "name": "映画情報（映画.com）",
-            "url": "https://eiga.com/movie/38288/",
+            "url": "https://eiga.com/movie/75287/",
             "type": "official"
           },
           {
@@ -3628,7 +3628,7 @@ const worksData = [
         "links": [
           {
             "name": "映画情報（映画.com）",
-            "url": "https://eiga.com/movie/106300/",
+            "url": "https://eiga.com/movie/38896/",
             "type": "official"
           },
           {
@@ -3731,7 +3731,7 @@ const worksData = [
         "links": [
           {
             "name": "映画情報（映画.com）",
-            "url": "https://eiga.com/movie/43606/",
+            "url": "https://eiga.com/movie/43655/",
             "type": "official"
           },
           {
